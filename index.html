@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>contact</title>
+</head>
+
+<body>
+    <section class="contact-section hidden" id="contact">
+        <h3>Contact Us</h3>
+        <p class="p-9">We`re here to help you 24/7. Get in touch.</p>
+        <div class="contact">
+            <form action="" class="contact-form" id="contactForm">
+
+                <input type="text" id="eventField" name="event" style="display: none;" class="input3"
+                    placeholder="Event Type" readonly>
+
+                <div class="form-2">
+                    <input type="text" placeholder="Full Name" class="input3" id="fullName" /><br>
+                    <span class="error" id="nameError"></span><br>
+                    <input type="email" placeholder="Email" class="input3 email-8" id="email2" /><br>
+                    <span class="error" id="emailError"></span><br>
+                    <input type="tel" placeholder="Enter Phone Number" class="input3" id="phoneNumber" /><br>
+                    <span class="error" id="phoneError"></span><br>
+                </div><br>
+                <textarea id="message" placeholder="Your Message" class="input3 message-7"></textarea><br>
+                <span class="error" id="messageError"></span>
+                <button type="submit" style="width: 50%; border-radius: 5px; margin-top: 20px;" id="submitBtn">Send
+                    Message</button>
+            </form>
+            <div class="contact-detail">
+                <p class="p-8">
+                    <i class="fa fa-map-marker"></i>
+                    Hotel 2025 & Suites, Lagos
+                </p>
+                <p class="p-8">
+                    <i class="fa fa-phone"></i>
+                    +234 7017540668
+                </p>
+                <p class="p-8">
+                    <i class="fa fa-envelope"></i>
+                    contact@hotel2025.com
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
